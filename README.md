@@ -1,4 +1,4 @@
-# Task 2 : Loom Fault Classifier from Vibration Data
+# Loom Fault Classifier from Vibration Data
 
 Tantuvi Textiles (fictional) wants early warnings from loom vibration. This project cleans 223 two-second recordings, turns 201 usable ones into features, and tests how well a random forest names the loom's condition.
 
